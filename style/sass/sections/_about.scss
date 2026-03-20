@@ -1,0 +1,20 @@
+// About Section Style
+.about {
+  .section-title {
+    margin-bottom: 30px;
+    color: $color-primary;
+  }
+
+  .social-links {
+    a {
+      font-size: 1.5rem;
+      margin-right: 20px;
+      color: $color-primary;
+
+      &:hover {
+        color: $color-accent;
+        transform: translateY(-3px);
+      }
+    }
+  }
+}

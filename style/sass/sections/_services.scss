@@ -1,0 +1,26 @@
+// Services Section Style
+.services {
+  .section-title {
+    margin-bottom: 50px;
+  }
+
+  .service-card {
+    @include transition;
+    border-bottom: 4px solid transparent;
+
+    &:hover {
+      transform: translateY(-10px);
+      border-color: $color-primary;
+    }
+
+    img {
+      max-height: 80px;
+      width: auto;
+    }
+
+    h3 {
+      font-size: 1.25rem;
+      margin-top: 15px;
+    }
+  }
+}

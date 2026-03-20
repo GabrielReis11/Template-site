@@ -1,0 +1,14 @@
+@import 'variables';
+@import 'mixins';
+@import 'base/base';
+
+// Components
+@import 'components/navbar';
+@import 'components/buttons';
+
+// Sections
+@import 'sections/hero';
+@import 'sections/about';
+@import 'sections/services';
+@import 'sections/gallery';
+@import 'sections/footer';

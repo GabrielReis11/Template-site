@@ -1,0 +1,14 @@
+// Estilos de Botões Globais
+.btn-custom {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: $color-primary;
+  color: $color-white;
+  border-radius: 5px;
+  @include transition;
+
+  &:hover {
+    background-color: $color-accent;
+    transform: translateY(-2px);
+  }
+}

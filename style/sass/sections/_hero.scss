@@ -1,0 +1,7 @@
+// Seção Hero
+.hero {
+  height: 100vh;
+  @include flex-center;
+  background-size: cover;
+  background-position: center;
+}

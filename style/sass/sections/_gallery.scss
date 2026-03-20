@@ -1,0 +1,23 @@
+// Gallery Style
+.gallery {
+  .section-title {
+    margin-bottom: 50px;
+  }
+
+  .gallery-item {
+    display: block;
+    overflow: hidden;
+    border-radius: 10px;
+
+    img {
+      @include transition(0.5s);
+      object-fit: cover;
+      height: 250px;
+      width: 100%;
+
+      &:hover {
+        transform: scale(1.1);
+      }
+    }
+  }
+}

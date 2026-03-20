@@ -1,0 +1,428 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Montserrat:wght@300;400;500;600&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+main {
+  overflow-x: hidden;
+  position: relative;
+}
+
+#sobre-mim,
+#atuacao,
+#abordagem,
+#depoimentos,
+#agendamento {
+  scroll-margin-top: 80px;
+}
+
+.main-header {
+  background-color: #F3DEB2 !important;
+  padding: 1rem 0;
+}
+.main-header .navbar-brand img {
+  height: 32px;
+  width: auto;
+}
+.main-header .nav-link {
+  font-family: "Montserrat", sans-serif;
+  color: #7A8260 !important;
+  font-weight: 400;
+  font-size: 1rem;
+  padding: 0.5rem 1rem !important;
+  position: relative;
+  transition: color 0.3s ease;
+}
+.main-header .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background-color: #74451F;
+  bottom: 2px;
+  left: 0;
+  transition: width 0.3s ease;
+}
+.main-header .nav-link.active, .main-header .nav-link:hover {
+  color: #74451F !important;
+  font-weight: 600;
+}
+.main-header .nav-link.active::after, .main-header .nav-link:hover::after {
+  width: 100%;
+}
+.main-header .social-area a {
+  color: #7A8260;
+  font-size: 1.25rem;
+  transition: transform 0.3s ease;
+  line-height: 1;
+}
+.main-header .social-area a:hover {
+  color: #74451F;
+  transform: translateY(-2px);
+}
+.main-header .navbar-toggler {
+  border: none;
+  padding: 0;
+}
+.main-header .navbar-toggler:focus {
+  box-shadow: none;
+}
+.main-header .navbar-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(116, 69, 31, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+@media (max-width: 991px) {
+  .main-header .navbar-nav {
+    text-align: center;
+    margin: 1rem 0;
+  }
+  .main-header .social-area {
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+}
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 600px;
+  background-image: url("../../img/bg-hero.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-section .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-section .hero-content {
+  text-align: center;
+  max-width: 900px;
+}
+.hero-section .hero-content h1 {
+  font-family: "DM Serif Display", serif;
+  color: #F3DEB2;
+  font-size: 3.5rem;
+  line-height: 1.2;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  font-style: italic;
+  letter-spacing: 1px;
+}
+@media (max-width: 768px) {
+  .hero-section .hero-content h1 {
+    font-size: 2.2rem;
+  }
+}
+.hero-section .hero-content .btn-hero {
+  background-color: #7A8260;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  padding: 12px 30px;
+  border-radius: 5px;
+  text-transform: none;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+.hero-section .hero-content .btn-hero:hover {
+  background-color: rgb(94.4690265487, 100.6637168142, 74.3362831858);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    background-attachment: scroll;
+  }
+}
+.about-section {
+  width: 100%;
+  padding: 5rem 0;
+  background: linear-gradient(to bottom, #F3DEB2 0%, #FFFFFF 100%);
+  /* --- Estilos do Texto --- */
+}
+.about-section .about-text .section-title {
+  font-family: "DM Serif Display", serif;
+  font-size: 2.5rem;
+  color: #74451F;
+  font-style: italic;
+  margin-bottom: 2rem;
+  position: relative;
+  display: inline-block;
+}
+.about-section .about-text .section-title::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #74451F;
+  margin-top: 5px;
+}
+.about-section .about-text .greeting {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.1rem;
+  color: #74451F;
+  margin-bottom: 0.2rem;
+}
+.about-section .about-text .architect-name {
+  font-family: "DM Serif Display", serif;
+  font-size: 3rem;
+  color: #74451F;
+  font-style: italic;
+}
+.about-section .about-text .bio-content p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #74451F;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+.about-section .about-text .bio-content p strong {
+  font-weight: 600;
+}
+.about-section .about-text .bio-content .highlight-sentence {
+  font-size: 1.1rem;
+  margin-top: 1rem;
+}
+.about-section .about-text .btn-about {
+  background-color: #7A8260;
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  padding: 12px 30px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: inline-block;
+  margin-top: 1rem;
+}
+.about-section .about-text .btn-about:hover {
+  background-color: rgb(94.4690265487, 100.6637168142, 74.3362831858);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.about-section .about-image {
+  text-align: center;
+}
+.about-section .about-image img {
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(10px 10px 20px rgba(0, 0, 0, 0.1));
+}
+
+@media (max-width: 991px) {
+  .about-section {
+    padding: 3rem 0;
+  }
+  .about-section .about-text {
+    text-align: center;
+  }
+  .about-section .about-text .bio-content p {
+    text-align: left;
+  }
+  .about-section .about-image {
+    margin-top: 2rem;
+  }
+}
+.services-section {
+  padding: 5rem 0;
+  background-color: #FFFFFF;
+  /* --- Lado Esquerdo: Texto --- */
+}
+.services-section .services-text .section-title {
+  font-family: "DM Serif Display", serif;
+  font-size: 2.5rem;
+  color: #74451F;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+.services-section .services-text .section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  background-color: #74451F;
+  margin-top: 5px;
+}
+.services-section .services-text p {
+  font-family: "Montserrat", sans-serif;
+  color: #74451F;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+.services-section .services-text .link-details {
+  color: #7A8260;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+.services-section .services-text .link-details:hover {
+  color: #74451F;
+}
+.services-section {
+  /* --- Lado Direito: Galeria Accordian --- */
+}
+.services-section .services-gallery-container {
+  display: flex;
+  height: 500px;
+  width: 100%;
+}
+.services-section .services-gallery-container .service-card {
+  flex: 1;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  cursor: pointer;
+  transition: flex 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  /* Overlay Escuro (Filtro) */
+}
+.services-section .services-gallery-container .service-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  transition: background-color 0.6s ease;
+  z-index: 1;
+}
+.services-section .services-gallery-container .service-card {
+  /* Texto do Card */
+}
+.services-section .services-gallery-container .service-card .card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+  z-index: 2;
+}
+.services-section .services-gallery-container .service-card .card-overlay h3 {
+  color: #F3DEB2;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.4;
+  margin: 0;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  transition: all 0.3s ease;
+}
+.services-section .services-gallery-container .service-card {
+  /* --- HOVER --- */
+}
+.services-section .services-gallery-container .service-card:hover {
+  flex: 3;
+}
+.services-section .services-gallery-container .service-card:hover::before {
+  background-color: rgba(0, 0, 0, 0);
+}
+.services-section .services-gallery-container .service-card:hover .card-overlay h3 {
+  font-size: 1.2rem;
+}
+.services-section .services-gallery-container {
+  /* Efeito nos cards NÃO focados */
+}
+.services-section .services-gallery-container:hover .service-card:not(:hover) {
+  flex: 0.5;
+}
+.services-section .services-gallery-container:hover .service-card:not(:hover)::before {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+.services-section .services-gallery-container:hover .service-card:not(:hover) {
+  filter: grayscale(60%);
+}
+.services-section {
+  /* Mobile continua igual */
+}
+
+@media (max-width: 991px) {
+  .services-section .services-gallery-container {
+    flex-direction: column;
+    height: auto;
+  }
+  .services-section .services-gallery-container .service-card {
+    height: 250px;
+    flex: none;
+  }
+  .services-section .services-gallery-container .service-card::before {
+    background-color: rgba(0, 0, 0, 0.3);
+  }
+}
+/* --- Estilo do Texto da Galeria --- */
+#projetos {
+  background: linear-gradient(to bottom, #FFFFFF 0%, #F3DEB2 100%);
+}
+#projetos .text-center {
+  max-width: 75%;
+  margin: 0 auto 4rem auto;
+  text-align: center;
+}
+#projetos {
+  /* 1. O Título "Galeria" */
+}
+#projetos .section-title {
+  font-family: "DM Serif Display", serif;
+  font-size: 3rem;
+  color: #74451F;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+  position: relative;
+  display: inline-block;
+}
+#projetos .section-title::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #74451F;
+  margin-top: 8px;
+  opacity: 0.8;
+}
+#projetos {
+  /* 2. O Texto de Apoio (Parágrafo) */
+}
+#projetos p {
+  font-family: "Montserrat", sans-serif;
+  color: #74451F;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  font-weight: 400;
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+/*# sourceMappingURL=style.css.map */
